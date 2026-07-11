@@ -1,0 +1,32 @@
+# --- Airflow ---
+logs/
+.webserver_mgmt.key
+standalone_admin_password.txt
+airflow.cfg
+airflow.db
+
+# --- Docker ---
+.env
+.docker/
+docker-compose.override.yml
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.poetry/
+.pytest_cache/
+.mypy_cache/
+
+# --- Editores de Código y OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
